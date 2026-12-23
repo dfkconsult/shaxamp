@@ -1,0 +1,10 @@
+cat << 'EOF' > .gitignore
+/target
+**/*.rs.bk
+*.swp
+*.sh
+*.txt
+*.pdf
+.DS_Store
+shaxamp_settings.json
+EOF
