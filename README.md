@@ -27,7 +27,7 @@
 ## Build & Run
 
 ```bash
-git clone https://github.com<DEIN-USERNAME>/shaxamp.git
+git clone https://github.com/dfkconsult/shaxamp.git
 cd shaxamp
 cargo run --release
 ```
