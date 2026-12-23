@@ -1,4 +1,4 @@
-![ShaxAmp Media Player](shaxamp designs.png)
+![ShaxAmp Media Player](shaxamp%20designs.png)
 
 # ShaxAmp
 
