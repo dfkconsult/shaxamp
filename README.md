@@ -1,3 +1,5 @@
+![ShaxAmp Media Player](shaxamp designs.png)
+
 # ShaxAmp
 
 **ShaxAmp** is a lightweight, retro-inspired desktop MP3 and Web Radio player written in **Rust** using **egui / eframe** and **rodio**.
